@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/basileus07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/basileus07/leetcode/tree/master/0229-majority-element-ii) |
 | [0486-predict-the-winner](https://github.com/basileus07/leetcode/tree/master/0486-predict-the-winner) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/basileus07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/basileus07/leetcode/tree/master/0229-majority-element-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/basileus07/leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/basileus07/leetcode/tree/master/0229-majority-element-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/basileus07/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/basileus07/leetcode/tree/master/3312-sorted-gcd-pair-queries) |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/basileus07/leetcode/tree/master/0229-majority-element-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/basileus07/leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 ## Stack
@@ -162,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/basileus07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/basileus07/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
@@ -203,5 +208,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/basileus07/leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
