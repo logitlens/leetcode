@@ -1,41 +1,20 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        int sz = nums.size();
-        int i = 0;
-        int j = sz - 1;
+        // Dutch National Flag Algorithm
 
-        // First pass: Move all 0s to the beginning
-        while (i < j) {
-            if (nums[j] == 0) {
-                while (i < j && nums[i] == 0)
-                    i++;
-
-                if (i < j) {
-                    swap(nums[i], nums[j]);
-                    i++;
-                }
+        int lo = 0, mid = 0, hi = nums.size()-1;
+        while (mid <= hi) {
+            if (nums[mid] == 0) {
+                swap(nums[lo], nums[mid]);
+                mid++;
+                lo++;
+            } else if (nums[mid] == 1) {
+                mid++;
+            } else {
+                swap(nums[mid], nums[hi]);
+                hi--;
             }
-            j--;
-        }
-
-        while (i < sz && nums[i] == 0)
-            i++;
-
-        // Second pass: Move all 1s after 0s
-        j = sz - 1;
-
-        while (i < j) {
-            if (nums[j] == 1) {
-                while (i < j && nums[i] == 1)
-                    i++;
-
-                if (i < j) {
-                    swap(nums[i], nums[j]);
-                    i++;
-                }
-            }
-            j--;
         }
     }
 };
