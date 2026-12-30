@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basileus07/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/basileus07/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/basileus07/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basileus07/leetcode/tree/master/0042-trapping-rain-water) |
 | [0072-edit-distance](https://github.com/basileus07/leetcode/tree/master/0072-edit-distance) |
 | [0486-predict-the-winner](https://github.com/basileus07/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/basileus07/leetcode/tree/master/0877-stone-game) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basileus07/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/basileus07/leetcode/tree/master/0075-sort-colors) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/basileus07/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/basileus07/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basileus07/leetcode/tree/master/0042-trapping-rain-water) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/basileus07/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Greedy
 |  |
@@ -159,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/basileus07/leetcode/tree/master/0042-trapping-rain-water) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/basileus07/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Matrix
 |  |
