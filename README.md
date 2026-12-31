@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/basileus07/leetcode/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/basileus07/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/basileus07/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/basileus07/leetcode/tree/master/0169-majority-element) |
@@ -228,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/basileus07/leetcode/tree/master/0075-sort-colors) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/basileus07/leetcode/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
